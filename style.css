@@ -1,0 +1,27 @@
+body { margin: 0; overflow: hidden; background: #000; font-family: sans-serif; }
+#ui-layer {
+    position: absolute;
+    top: 40px;
+    width: 100%;
+    z-index: 10;
+    pointer-events: none;
+    text-align: center;
+}
+#status {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: #fff;
+    letter-spacing: 6px;
+    text-shadow: 0 0 20px rgba(0, 255, 255, 0.8);
+    text-transform: uppercase;
+}
+#webcam {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 200px;
+    border-radius: 12px;
+    border: 2px solid #00ffff;
+    transform: scaleX(-1);
+    z-index: 100;
+}
